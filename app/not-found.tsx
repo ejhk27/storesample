@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <main id="main-content" className="container section"><p className="eyebrow">404 / Missing page</p><h1 className="display" style={{fontSize:"8rem"}}>Not in this edition.</h1><Link className="button" href="/shop">Return to shop</Link></main>}

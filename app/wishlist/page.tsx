@@ -1,0 +1,1 @@
+import {Page} from "@/components/ui/page";import {WishlistView} from "@/components/wishlist/wishlist-view";export default function Wishlist(){return <Page eyebrow="Saved locally" title="Wishlist"><WishlistView/></Page>}

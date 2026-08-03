@@ -1,0 +1,1 @@
+import {LegalPage} from "@/components/ui/content-page";export default function P(){return <LegalPage title="Privacy Policy" sections={["Data controller","Information collected","Purpose and legal basis","Service providers","Retention","Customer rights","Contact"]}/>}

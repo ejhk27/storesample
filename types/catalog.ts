@@ -1,0 +1,11 @@
+export type Currency = "USD" | "LBP";
+export type InventoryStatus = "in_stock" | "low_stock" | "out_of_stock" | "preorder" | "made_to_order" | "unavailable";
+export type Media = { src: string; alt: string };
+export type Seo = { title: string; description: string };
+export type ProductVariant = { id: string; productId: string; size: string; color: string; sku: string; priceOverride?: number; inventoryQuantity: number; inventoryStatus: InventoryStatus; imageOverride?: string; active: boolean };
+export type LookbookFrame = { id: string; type: "full-bleed" | "contact-sheet" | "annotation" | "typographic" | "material" | "closing"; collectionName: string; image?: Media; caption: string; productIds: string[]; garmentNotes?: string; photographerCredit?: string; background: "paper" | "ink" | "accent"; textPosition: "start" | "end"; sequence: number };
+export type Product = { id: string; slug: string; code: string; name: string; shortDescription: string; description: string; materials: string; care: string; categoryId: string; collectionId: string; tags: string[]; images: Media[]; price: number; compareAtPrice?: number; currency: Currency; variants: ProductVariant[]; sizes: string[]; colors: string[]; inventoryStatus: InventoryStatus; featured: boolean; newArrival: boolean; active: boolean; seo: Seo };
+export type Collection = { id: string; slug: string; name: string; number: string; description: string; campaignStatement: string; heroImage: Media; productIds: string[]; lookbookFrames: LookbookFrame[]; active: boolean; seo: Seo };
+export type Category = { id: string; slug: string; name: string; description: string; image: Media; productIds: string[]; active: boolean };
+export type CartLine = { id: string; productId: string; variantId: string; productName: string; productCode: string; size: string; color: string; unitPrice: number; quantity: number; currency: Currency; image: string; inventoryStatus: InventoryStatus };
+export type Cart = { id: string; lines: CartLine[]; version: 1 };

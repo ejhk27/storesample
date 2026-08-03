@@ -1,0 +1,1 @@
+import {LegalPage} from "@/components/ui/content-page";export default function P(){return <LegalPage title="Returns and Refunds" sections={["Return window","Exchange window","Sale items","Worn products and tags","Hygiene-sensitive products","Return shipping","Damaged products","Incorrect orders","Refund method"]}/>}

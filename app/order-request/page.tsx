@@ -1,0 +1,1 @@
+import {Page} from "@/components/ui/page";import {OrderRequestForm} from "@/components/forms/order-request";export default function OrderRequest(){return <Page eyebrow="Mock mode / no payment" title="Order request"><p>Send the studio a request for review. Submission does not create a confirmed order.</p><OrderRequestForm/></Page>}

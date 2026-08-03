@@ -1,0 +1,1 @@
+import {LegalPage} from "@/components/ui/content-page";export default function P(){return <LegalPage title="Accessibility Statement" sections={["Commitment","Conformance target","Known limitations","Feedback","Contact"]}/>}

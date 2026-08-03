@@ -1,0 +1,4 @@
+import type {Currency} from "@/types/catalog";
+export type DeliveryRegion={id:string;name:string;available:boolean;fee:number;currency:Currency;estimate:string;freeThreshold?:number;pickup:boolean};
+export const deliveryRegions:DeliveryRegion[]=[{id:"beirut",name:"Beirut",available:true,fee:5,currency:"USD",estimate:"Placeholder: 1–2 business days",freeThreshold:200,pickup:true},{id:"mount-lebanon",name:"Mount Lebanon",available:true,fee:7,currency:"USD",estimate:"Placeholder: 2–3 business days",freeThreshold:250,pickup:false},...["North","South","Bekaa"].map(name=>({id:name.toLowerCase(),name,available:true,fee:9,currency:"USD" as const,estimate:"Placeholder: 2–4 business days",pickup:false})),{id:"other",name:"Other",available:false,fee:0,currency:"USD",estimate:"Contact the studio",pickup:false}];
+export const calculateDelivery=(region:DeliveryRegion,subtotal:number,pickup=false)=>pickup?0:region.freeThreshold&&subtotal>=region.freeThreshold?0:region.fee;

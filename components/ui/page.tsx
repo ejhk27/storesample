@@ -1,0 +1,4 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
+export function Page({ eyebrow, title, children }: { eyebrow?: string; title: string; children?: ReactNode }) { return <main id="main-content" className="container section"><p className="eyebrow">{eyebrow}</p><h1 className="display" style={{fontSize:"clamp(3rem,8vw,7rem)",margin:0}}>{title}</h1>{children ?? <p className="notice">This intentional placeholder will be completed with verified store content.</p>}</main> }
+export function Breadcrumbs({ items }: { items: { label: string; href?: string }[] }) { return <nav aria-label="Breadcrumb"><ol style={{display:"flex",gap:".5rem",listStyle:"none",padding:0}}>{items.map((item,i)=><li key={item.label}>{item.href?<Link href={item.href}>{item.label}</Link>:<span aria-current="page">{item.label}</span>}{i<items.length-1&&" /"}</li>)}</ol></nav> }

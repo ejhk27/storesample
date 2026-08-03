@@ -1,0 +1,1 @@
+import {ContentPage} from "@/components/ui/content-page";export default function Returns(){return <ContentPage title="Returns"><p>Return and exchange windows, eligible products, tags, hygiene-sensitive goods, return shipping, damaged goods, incorrect orders, and refund methods are configurable placeholders requiring store and legal approval.</p></ContentPage>}

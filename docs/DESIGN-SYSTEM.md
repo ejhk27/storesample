@@ -1,0 +1,2 @@
+# Design System
+CSS variables in `app/globals.css` define warm paper, ink, burnt-orange seasonal accent, borders, spacing, editorial serif display type, neutral body type, content widths, motion timings, focus rings, layers, and minimal radius. Layout favors straight media, rules, asymmetry, and contact-sheet rhythm. Avoid gradients, glass, pill navigation, fake urgency, and uniform rounded cards.

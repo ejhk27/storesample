@@ -1,0 +1,1 @@
+import {LegalPage} from "@/components/ui/content-page";export default function P(){return <LegalPage title="Cookie Policy" sections={["Essential storage","Analytics consent","Marketing consent","Managing preferences","Retention"]}/>}

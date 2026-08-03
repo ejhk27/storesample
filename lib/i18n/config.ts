@@ -1,0 +1,1 @@
+export const locales=["en","ar","fr"] as const;export type Locale=typeof locales[number];export const direction=(locale:Locale)=>locale==="ar"?"rtl":"ltr";export const formatNumber=(value:number,locale:Locale)=>new Intl.NumberFormat(locale).format(value);export const formatDate=(date:Date,locale:Locale)=>new Intl.DateTimeFormat(locale,{dateStyle:"medium"}).format(date);

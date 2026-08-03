@@ -1,0 +1,2 @@
+# Routing
+Explicit App Router pages own `/`, shop, collection/product dynamic details, search, wishlist, cart, order request, information, legal, API, sitemap, and robots routes. There is no Pages Router and no root catch-all. Future localization should use explicit `[locale]` route groups with middleware limited to configured locale prefixes; never introduce `app/[[...slug]]` or root `app/[...slug]`.

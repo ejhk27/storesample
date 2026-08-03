@@ -1,0 +1,1 @@
+"use client";export default function ErrorPage({reset}:{reset:()=>void}){return <main id="main-content" className="container section"><h1 className="display" style={{fontSize:"6rem"}}>Something shifted.</h1><p>We could not load this page.</p><button className="button" onClick={reset}>Try again</button></main>}

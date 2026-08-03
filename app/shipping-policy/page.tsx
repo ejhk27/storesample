@@ -1,0 +1,1 @@
+import {LegalPage} from "@/components/ui/content-page";export default function P(){return <LegalPage title="Shipping Policy" sections={["Delivery regions","Fees","Time estimates","Store pickup","Delays","Incorrect addresses","Contact"]}/>}
